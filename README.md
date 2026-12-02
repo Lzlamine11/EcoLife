@@ -109,4 +109,4 @@ async def decomposicao(ctx, material: str = None):
         )
 
 
-bot.run("MTU3NzgwOTU2MjcxNzY1MTE3Nw.GSIE9d.V-SDh0bmWMrEvsKOkJMLm7mU5x99muNKKbxejQ")
+bot.run("seu_token_aqui")
